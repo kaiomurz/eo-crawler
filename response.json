@@ -1,0 +1,39 @@
+{
+    "collaborative": false,
+    "description": "Soundtrack from the Entitled Opinions podcast by Robert Harrison",
+    "external_urls": {
+        "spotify": "https://open.spotify.com/playlist/010q4b8qcqB8LAdKLt5SrF"
+    },
+    "followers": {
+        "href": null,
+        "total": 0
+    },
+    "href": "https://api.spotify.com/v1/playlists/010q4b8qcqB8LAdKLt5SrF",
+    "id": "010q4b8qcqB8LAdKLt5SrF",
+    "images": [],
+    "primary_color": null,
+    "name": "Entitled Opinions",
+    "type": "playlist",
+    "uri": "spotify:playlist:010q4b8qcqB8LAdKLt5SrF",
+    "owner": {
+        "href": "https://api.spotify.com/v1/users/kaiomurz",
+        "id": "kaiomurz",
+        "type": "user",
+        "uri": "spotify:user:kaiomurz",
+        "display_name": null,
+        "external_urls": {
+            "spotify": "https://open.spotify.com/user/kaiomurz"
+        }
+    },
+    "public": true,
+    "snapshot_id": "AAAA3Z0dQm4R7Az0EOeEBgKd3Ku2dSnC",
+    "tracks": {
+        "limit": 100,
+        "next": null,
+        "offset": 0,
+        "previous": null,
+        "href": "https://api.spotify.com/v1/playlists/010q4b8qcqB8LAdKLt5SrF/tracks",
+        "total": 0,
+        "items": []
+    }
+}
